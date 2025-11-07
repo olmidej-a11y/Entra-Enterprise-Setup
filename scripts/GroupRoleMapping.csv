@@ -1,0 +1,30 @@
+Department,JobTitle,AzureRole
+IT_Helpdesk_L1,Helpdesk Technician (Junior),Directory Readers
+IT_Helpdesk_L1,Helpdesk Technician (Senior),Directory Readers
+IT_Helpdesk_L1,Helpdesk Manager,Helpdesk Administrator
+IT_Operators_L2,System Operator (Junior),Directory Readers
+IT_Operators_L2,System Operator (Senior),Directory Readers
+IT_Operators_L2,Operations Manager,Helpdesk Administrator
+IT_SysAdmins_L3,System Administrator (Junior),Global Reader
+IT_SysAdmins_L3,System Administrator (Senior),Global Reader
+IT_SysAdmins_L3,Infrastructure Manager,Global Reader
+IT_Security,Security Analyst (Junior),Security Reader
+IT_Security,Security Engineer (Senior),Security Reader
+IT_Security,Security Manager,Security Reader
+IT_Development,Software Developer (Junior),Reports Reader
+IT_Development,Software Developer (Senior),Reports Reader
+IT_Development,Development Manager,Reports Reader
+IT_DevOps,DevOps Engineer (Junior),Reports Reader
+IT_DevOps,DevOps Engineer (Senior),Reports Reader
+IT_DevOps,DevOps Manager,Reports Reader
+IT_QA,QA Tester (Junior),Reports Reader
+IT_QA,QA Tester (Senior),Reports Reader
+IT_QA,QA Lead,Reports Reader
+HR,HR Assistant,User Administrator
+HR,HR Manager,User Administrator
+Finance,Accountant,Reports Reader
+Finance,Finance Manager,Reports Reader
+Sales,Sales Associate,Reports Reader
+Sales,Sales Manager,Reports Reader
+Executive,Chief Executive Officer,Global Reader
+Executive,Chief Technology Officer,Global Reader

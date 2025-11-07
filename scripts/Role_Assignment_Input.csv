@@ -1,0 +1,30 @@
+Department,JobTitle,GroupId,GroupName
+IT_Helpdesk_L1,Helpdesk Technician (Junior),,LayiCorp-IT_Helpdesk_L1-Helpdesk_Technician_(Junior)
+IT_Helpdesk_L1,Helpdesk Technician (Senior),,LayiCorp-IT_Helpdesk_L1-Helpdesk_Technician_(Senior)
+IT_Helpdesk_L1,Helpdesk Manager,,LayiCorp-IT_Helpdesk_L1-Helpdesk_Manager
+IT_Operators_L2,System Operator (Junior),,LayiCorp-IT_Operators_L2-System_Operator_(Junior)
+IT_Operators_L2,System Operator (Senior),,LayiCorp-IT_Operators_L2-System_Operator_(Senior)
+IT_Operators_L2,Operations Manager,,LayiCorp-IT_Operators_L2-Operations_Manager
+IT_SysAdmins_L3,System Administrator (Junior),,LayiCorp-IT_SysAdmins_L3-System_Administrator_(Junior)
+IT_SysAdmins_L3,System Administrator (Senior),,LayiCorp-IT_SysAdmins_L3-System_Administrator_(Senior)
+IT_SysAdmins_L3,Infrastructure Manager,,LayiCorp-IT_SysAdmins_L3-Infrastructure_Manager
+IT_Security,Security Analyst (Junior),,LayiCorp-IT_Security-Security_Analyst_(Junior)
+IT_Security,Security Engineer (Senior),,LayiCorp-IT_Security-Security_Engineer_(Senior)
+IT_Security,Security Manager,,LayiCorp-IT_Security-Security_Manager
+IT_Development,Software Developer (Junior),,LayiCorp-IT_Development-Software_Developer_(Junior)
+IT_Development,Software Developer (Senior),,LayiCorp-IT_Development-Software_Developer_(Senior)
+IT_Development,Development Manager,,LayiCorp-IT_Development-Development_Manager
+IT_DevOps,DevOps Engineer (Junior),,LayiCorp-IT_DevOps-DevOps_Engineer_(Junior)
+IT_DevOps,DevOps Engineer (Senior),,LayiCorp-IT_DevOps-DevOps_Engineer_(Senior)
+IT_DevOps,DevOps Manager,,LayiCorp-IT_DevOps-DevOps_Manager
+IT_QA,QA Tester (Junior),,LayiCorp-IT_QA-QA_Tester_(Junior)
+IT_QA,QA Tester (Senior),,LayiCorp-IT_QA-QA_Tester_(Senior)
+IT_QA,QA Lead,,LayiCorp-IT_QA-QA_Lead
+HR,HR Assistant,,LayiCorp-HR-HR_Assistant
+HR,HR Manager,,LayiCorp-HR-HR_Manager
+Finance,Accountant,,LayiCorp-Finance-Accountant
+Finance,Finance Manager,,LayiCorp-Finance-Finance_Manager
+Sales,Sales Associate,,LayiCorp-Sales-Sales_Associate
+Sales,Sales Manager,,LayiCorp-Sales-Sales_Manager
+Executive,Chief Executive Officer,,LayiCorp-Executive-Chief_Executive_Officer
+Executive,Chief Technology Officer,,LayiCorp-Executive-Chief_Technology_Officer

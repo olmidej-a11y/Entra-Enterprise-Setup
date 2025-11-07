@@ -1,0 +1,30 @@
+FirstName,LastName,Department,JobTitle
+Alice,Johnson,IT_Helpdesk_L1,Helpdesk Technician (Junior)
+Ben,Williams,IT_Helpdesk_L1,Helpdesk Technician (Senior)
+Clara,Brown,IT_Helpdesk_L1,Helpdesk Manager
+David,Clark,IT_Operators_L2,System Operator (Junior)
+Ella,Martinez,IT_Operators_L2,System Operator (Senior)
+Frank,Young,IT_Operators_L2,Operations Manager
+Grace,Lopez,IT_SysAdmins_L3,System Administrator (Junior)
+Henry,Miller,IT_SysAdmins_L3,System Administrator (Senior)
+Isla,Walker,IT_SysAdmins_L3,Infrastructure Manager
+Jack,Anderson,IT_Security,Security Analyst (Junior)
+Karen,Taylor,IT_Security,Security Engineer (Senior)
+Liam,Nguyen,IT_Security,Security Manager
+Mia,Roberts,IT_Development,Software Developer (Junior)
+Noah,Harris,IT_Development,Software Developer (Senior)
+Olivia,King,IT_Development,Development Manager
+Peter,Scott,IT_DevOps,DevOps Engineer (Junior)
+Quinn,Allen,IT_DevOps,DevOps Engineer (Senior)
+Ruby,Adams,IT_DevOps,DevOps Manager
+Sam,Green,IT_QA,QA Tester (Junior)
+Tina,Collins,IT_QA,QA Tester (Senior)
+Uma,Patel,IT_QA,QA Lead
+Victor,Wood,HR,HR Assistant
+Wendy,Price,HR,HR Manager
+Xavier,Evans,Finance,Accountant
+Yara,Hughes,Finance,Finance Manager
+Zane,Moore,Sales,Sales Associate
+Ava,Baker,Sales,Sales Manager
+Leo,Carter,Executive,Chief Executive Officer
+Sophie,Bennett,Executive,Chief Technology Officer
