@@ -42,7 +42,7 @@ Example:
 | [LayiCorp-Users.csv](scripts/LayiCorp-Users.csv) | Defines all users (FirstName, LastName, Department, JobTitle). |
 | [GroupRoleMapping.csv](scripts/GroupRoleMapping.csv)| Maps departments and job titles to Entra roles. |
 | [Role_Assignment_Input.csv](scripts/Role_Assignment_Input.csv) | Defines which groups should receive which Entra roles. |
-| [OutputLog.txt](scripts/OutputLog.txt) | Execution log (tracks creation and membership actions). |
+| [OutputLog.txt](exports/OutputLog.txt) | Execution log (tracks creation and membership actions). |
 | [Groups_20251106-175615.csv](exports/Groups_20251106-175615.csv) | Export of all groups created in Entra ID. |
 | [GroupMembers_20251106-175615.csv](exports/GroupMembers_20251106-175615.csv) | Export of all user-to-group membership mappings. |
 | [ResolvedRoleAssignments_20251106-175615.csv](exports/ResolvedRoleAssignments_20251106-175615.csv) | Verified role assignments per group. |
