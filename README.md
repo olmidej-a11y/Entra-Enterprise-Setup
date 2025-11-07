@@ -38,15 +38,15 @@ Example:
 
 | File | Purpose |
 |------|----------|
-| ![CreateUsers.ps1](scripts/CreateUsers.ps1) | Creates users, groups, and assigns users to groups automatically. |
-| ![LayiCorp-Users.csv](scripts/LayiCorp-Users.csv) | Defines all users (FirstName, LastName, Department, JobTitle). |
-| ![GroupRoleMapping.csv](scripts/GroupRoleMapping.csv)| Maps departments and job titles to Entra roles. |
-| ![Role_Assignment_Input.csv](scripts/Role_Assignment_Input.csv) | Defines which groups should receive which Entra roles. |
-| ![OutputLog.txt](scripts/OutputLog.txt) | Execution log (tracks creation and membership actions). |
-| ![Groups_20251106-175615.csv](exports/Groups_20251106-175615.csv) | Export of all groups created in Entra ID. |
-| ![GroupMembers_20251106-175615.csv](exports/GroupMembers_20251106-175615.csv) | Export of all user-to-group membership mappings. |
-| ![ResolvedRoleAssignments_20251106-175615.csv](exports/ResolvedRoleAssignments_20251106-175615.csv) | Verified role assignments per group. |
-| ![RoleAssignments_20251106-175615.csv](exports/RoleAssignments_20251106-175615.csv) | Raw export of Entra ID role assignments. |
+| [CreateUsers.ps1](scripts/CreateUsers.ps1) | Creates users, groups, and assigns users to groups automatically. |
+| [LayiCorp-Users.csv](scripts/LayiCorp-Users.csv) | Defines all users (FirstName, LastName, Department, JobTitle). |
+| [GroupRoleMapping.csv](scripts/GroupRoleMapping.csv)| Maps departments and job titles to Entra roles. |
+| [Role_Assignment_Input.csv](scripts/Role_Assignment_Input.csv) | Defines which groups should receive which Entra roles. |
+| [OutputLog.txt](scripts/OutputLog.txt) | Execution log (tracks creation and membership actions). |
+| [Groups_20251106-175615.csv](exports/Groups_20251106-175615.csv) | Export of all groups created in Entra ID. |
+| [GroupMembers_20251106-175615.csv](exports/GroupMembers_20251106-175615.csv) | Export of all user-to-group membership mappings. |
+| [ResolvedRoleAssignments_20251106-175615.csv](exports/ResolvedRoleAssignments_20251106-175615.csv) | Verified role assignments per group. |
+| [RoleAssignments_20251106-175615.csv](exports/RoleAssignments_20251106-175615.csv) | Raw export of Entra ID role assignments. |
 
 
 ---
@@ -84,9 +84,9 @@ After setup, all role inheritance is automatic. Adding a user to a group applies
 ### 3.Verify Role Assignments
 Check  exports:
 
-- ![ResolvedRoleAssignments](exports/ResolvedRoleAssignments_20251106-175615.csv)
+- [ResolvedRoleAssignments](exports/ResolvedRoleAssignments_20251106-175615.csv)
 
-- ![RoleAssignments](exports/RoleAssignments_20251106-175615.csv)
+- [RoleAssignments](exports/RoleAssignments_20251106-175615.csv)
 
 
 
