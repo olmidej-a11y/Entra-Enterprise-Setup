@@ -1,9 +1,17 @@
 # LayiCorp Entra ID Enterprise Automation
 
 ## Overview
-This project automates **user provisioning, group management, and Entra ID (Azure AD)** access control using PowerShell and the Microsoft Graph API.
+This project simulates enterprise-grade identity lifecycle automation in Microsoft Entra ID, automating user provisioning, group management, and access control using PowerShell and Microsoft Graph.
 
-It delivers an **Infrastructure-as-Code (IaC)** approach to identity governance by enabling repeatable, scalable, and auditable provisioning of users and role-based access assignments.
+It delivers an Infrastructure-as-Code (IaC) approach to identity governance, enabling repeatable, scalable, and auditable provisioning of users and role-based access assignments.
+
+---
+
+## Why This Matters
+Manual identity provisioning in enterprise environments is slow, inconsistent, and introduces security risks through misconfigured access and privilege sprawl.
+
+This project demonstrates how identity lifecycle management can be automated, standardised, and governed in enterprise environments using configuration-driven workflows.
+
 
 ---
 
@@ -133,15 +141,15 @@ Check  exports:
                   └───────────────────────────────┘
 
 ---                  
-## Outcome
-|Category |	Status|
-|---------|-------|
-|User Creation |Automated |
-|Group Creation |Automated |
-|Membership Assignment |Automated |
-|Role Assignment |	 Manually Initialized, Automatically Inherited |
-|Logging & Documentation |	 Automated |
+## Impact
 
+- Automated end-to-end identity provisioning, eliminating manual user and group setup  
+- Enforced consistent role-based access control using group inheritance  
+- Reduced risk of misconfigured permissions through standardised identity workflows  
+- Enabled repeatable environment rebuilds using configuration-driven automation  
+- Demonstrated scalable identity lifecycle management aligned with enterprise practices
+
+This project demonstrates how enterprise identity environments can be fully rebuilt from configuration, enabling consistent, auditable, and scalable identity management.
 ---
 
 ## Logs & Verification
@@ -190,20 +198,7 @@ At completion:
 - Log-based auditing
 
 ---
-## Notes
-This project demonstrates a practical, enterprise-grade implementation of Identity Lifecycle Automation using Entra ID, Powershell and Microsoft Graph.
 
-Designed for clarity, scalability, and auditability. It allows complete environment rebuilds through configuration files alone.
-
----
-## Summary
-- LayiCorp Entra Automation =
-Automated provisioning + Role-based structure + Auditable results.
-
-- Adding a new user is now as simple as updating LayiCorp-Users.csv.
-The system takes care of group placement and inherited permissions.
-
----
 ## Quick Start Setup
 1. Install Required Module
 
